@@ -75,3 +75,6 @@ Thumbs.db
 *.crdownload
 scratch/
 nb_cells/
+
+paper/*.html
+

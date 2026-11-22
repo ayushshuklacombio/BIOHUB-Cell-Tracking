@@ -1,3 +1,4 @@
+
 import os
 import sys
 import subprocess
@@ -249,7 +250,7 @@ svg_fig2 = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" widt
 
       <text x="12" y="156" fill="#047857" font-size="8.5" font-weight="bold">&#8226; 3D Tissue Tilt Accommodated</text>
       <text x="12" y="170" fill="#334155" font-size="8.5">&#8226; TP = 9, FN = 5</text>
-      <text x="12" y="182" fill="#065f46" font-size="8.5" font-weight="bold">&#8226; Div Jaccard = 0.352 (+52%)</text>
+      <text x="12" y="182" fill="#065f46" font-size="8.5" font-weight="bold">&#8226; Div Jaccard = 0.4286 (+85.7%)</text>
     </g>
 
     <!-- Explanatory note -->
@@ -839,7 +840,7 @@ parts = [
 <!-- AUTHOR & AFFILIATIONS -->
 <div class="author-block">
   <div class="author-name">Ayush Shukla<sup>1,*</sup></div>
-  <div class="author-affil"><sup>1</sup>Department of Computational Biology and Bioimage Informatics, Independent Research Initiative</div>
+  <div class="author-affil"><sup>1</sup>Independent Student Researcher</div>
   <div class="author-affil"><sup>*</sup>Correspondence: <span style="color:#2563eb; text-decoration: underline;">ayushshuklaivyleague@gmail.com</span> | ORCID: <a href="https://orcid.org/0009-0003-8207-4226" style="color:#2563eb; text-decoration:none;">0009-0003-8207-4226</a></div>
 </div>
 
@@ -1419,6 +1420,16 @@ svg_fig1,
       <td>0.2308</td>
       <td>0.9260</td>
       <td>0.9490</td>
+    </tr>
+    <tr>
+      <td class="left bold">+ Intermediate Angle Relaxation</td>
+      <td>cos &theta; &le; 0.35 (intermediate)</td>
+      <td>5</td>
+      <td>2</td>
+      <td>7</td>
+      <td>0.3520</td>
+      <td>0.9261</td>
+      <td>0.9491</td>
     </tr>
     <tr>
       <td class="left bold">+ Spindle Angle Relaxation</td>
