@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Tracing 4D Volumetric Embryonic Cell Lineages from Anisotropic Light-Sheet Microscopy"
+message: "If you use this codebase or analysis, please cite this repository."
+type: software
+authors:
+  - family-names: Shukla
+    given-names: Ayush
+    email: ayushshuklaivyleague@gmail.com
+    orcid: "https://orcid.org/0009-0003-8207-4226"
+repository-code: "https://github.com/ayushshuklacombio/BIOHUB-Cell-Tracking"
+url: "https://github.com/ayushshuklacombio/BIOHUB-Cell-Tracking"
+license: MIT
+date-released: "2026-11-22"
+keywords:
+  - bioimaging
+  - cell-tracking
+  - light-sheet-microscopy
+  - integer-programming
+  - pytorch
